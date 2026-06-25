@@ -7,17 +7,17 @@
   <style>
     :root {
   --backgroundcolor: #ffffff;
-  --textdecorative: #121212;
+  --text-color: #121212;
   }
   body {
     font-family: Arial, sans-serif;
     margin: 20px;
     background-color: var(--backgroundcolor);
-    color: var(--textdecorative);
+    color: var(--text-color);
   }
 
   h1 {
-    color: var(--textdecorative);
+    color: var(--text-color);
   }
 
   form {
@@ -60,10 +60,10 @@
         const currentBgColor = getComputedStyle(root).getPropertyValue("--backgroundcolor").trim();
         if (currentBgColor === "#ffffff") {
           root.style.setProperty("--backgroundcolor", "#121212");
-          root.style.setProperty("--textdecorative", "#ffffff");
+          root.style.setProperty("--text-color", "#ffffff");
         } else {
           root.style.setProperty("--backgroundcolor", "#ffffff");
-          root.style.setProperty("--textdecorative", "#121212");
+          root.style.setProperty("--text-color", "#121212");
         }
       });
     });
@@ -89,4 +89,4 @@
     <input type="submit" value="Enviar" />
   </form>
 </body>
-</html>
+</html>>
