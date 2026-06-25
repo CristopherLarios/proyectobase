@@ -4,9 +4,74 @@
 <head>
   <meta charset="UTF-8" />
   <title>Página 2</title>
+  <style>
+    :root {
+  --backgroundcolor: #ffffff;
+  --text-color: #121212;
+  }
+  body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: var(--backgroundcolor);
+    color: var(--text-color);
+  }
+
+  h1 {
+    color: var(--text-color);
+  }
+
+  form {
+    margin-top: 20px;
+  }
+
+  label {
+    font-weight: bold;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  input[type="submit"]:hover {
+    background-color: #45a049;
+  }
+  </style>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const button = document.getElementById("cambiartema");
+      button.addEventListener("click", function () {
+        const root = document.documentElement;
+        const currentBgColor = getComputedStyle(root).getPropertyValue("--backgroundcolor").trim();
+        if (currentBgColor === "#ffffff") {
+          root.style.setProperty("--backgroundcolor", "#121212");
+          root.style.setProperty("--text-color", "#ffffff");
+        } else {
+          root.style.setProperty("--backgroundcolor", "#ffffff");
+          root.style.setProperty("--text-color", "#121212");
+        }
+      });
+    });
+  </script>
 </head>
 
 <body>
+  <button id="cambiartema">Cambiar Tema</button>
   <h1>Página 2</h1>
   <p>Contenido a editar por el miembro 2 del equipo.</p>
 
@@ -24,4 +89,4 @@
     <input type="submit" value="Enviar" />
   </form>
 </body>
-</html>
+</html>>
