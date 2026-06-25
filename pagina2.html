@@ -7,21 +7,31 @@
 </head>
 
 <body>
-  <h1>Página 2</h1>
-  <p>Contenido a editar por el miembro 2 del equipo.</p>
+  <h1>Contacto</h1>
+  </form action="#"method="post">
+  <div>
+    <label for="nombre">Nombre completo</label><br />
+    <input type="text" id="nombre" name="nombre" placeholder="Ej: Camila" required />
 
-  <h2>Formulario de contacto</h2>
-  <form action="/enviar" method="post">
-    <label for="nombre">Nombre:</label><br />
-    <input type="text" id="nombre" name="nombre" required /><br /><br />
+  </div>
+  <br />
+  <div>
+    <label for="mensaje">mensaje</label><br />
+    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+  </div>
+  <br />
+  <input type="submit" value="Enviar mensaje" />
+</form>
 
-    <label for="correo">Correo electrónico:</label><br />
-    <input type="email" id="correo" name="correo" required /><br /><br />
 
-    <label for="mensaje">Mensaje:</label><br />
-    <textarea id="mensaje" name="mensaje" rows="5" cols="40" required></textarea><br /><br />
 
-    <input type="submit" value="Enviar" />
-  </form>
+
+
+
+
+
+
+
+
 </body>
 </html>
