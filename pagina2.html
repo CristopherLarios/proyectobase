@@ -52,6 +52,22 @@
     background-color: #45a049;
   }
   </style>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const button = document.getElementById("cambiartema");
+      button.addEventListener("click", function () {
+        const root = document.documentElement;
+        const currentBgColor = getComputedStyle(root).getPropertyValue("--bg-color").trim();
+        if (currentBgColor === "#ffffff") {
+          root.style.setProperty("--bg-color", "#121212");
+          root.style.setProperty("--text-color", "#ffffff");
+        } else {
+          root.style.setProperty("--bg-color", "#ffffff");
+          root.style.setProperty("--text-color", "#121212");
+        }
+      });
+    });
+  </script>
 </head>
 
 <body>
