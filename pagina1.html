@@ -14,3 +14,68 @@
   </section>
 </body>
 </html>
+<h3 style="color: brown;"
+ <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Funcional</title>
+    <style>
+        /* Un diseño rápido para que se vea genial */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            background-color: #f0f2f5;
+            color: #333;
+            margin-top: 100px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            display: inline-block;
+        }
+        button {
+            padding: 12px 24px;
+            font-size: 16px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .numero {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #007bff;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>¡Código Funcional!</h1>
+        <p>Presiona el botón para interactuar con la página.</p>
+        
+        <div class="numero" id="contador">0</div>
+        
+        <button onclick="incrementar()">¡Clicéame!</button>
+    </div>
+
+    <script>
+        // La lógica que hace que todo funcione
+        let clics = 0;
+
+        function incrementar() {
+            clics++; // Suma 1 al contador
+            // Cambia el texto del HTML con el nuevo valor
+            document.getElementById("contador").innerText = clics;
+        }
+    </script>
+
+</body>
+</html>
